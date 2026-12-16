@@ -28,20 +28,32 @@ a{color:var(--accent)}
 
 <main>
   <h1>Witch's Greenhouse Privacy Policy</h1>
-  <p class="date">Last updated October 31, 2026</p>
+  <p class="date">Last updated December 16, 2026</p>
   <p>Witch's Greenhouse is a match-3 and decorating game for iPhone and iPad. This page explains what information the game uses and why.</p>
 
   <h2>What stays on your device</h2>
-  <p>Your progress, coins, gems, plants, pets and settings are saved on your device. We don't have an account system. Deleting the app deletes this saved progress unless you use Game Center (below).</p>
+  <p>Your progress, coins, gems, plants, pets, album and settings are saved on your device. We don't have a sign-up or login screen. Deleting the app deletes this saved progress unless you use Game Center (below). Reminder notifications, such as when your plants need water, are scheduled on your device and nothing about them is sent to us.</p>
 
   <h2>Game Center and leaderboards</h2>
   <p>If you're signed in to Game Center, Apple stores a copy of your progress in your iCloud account so you can continue on another device, and your highest level and stars collected are sent to Game Center leaderboards. The player name you choose in the game (up to 10 letters or numbers) is stored with your leaderboard scores and shown to other players. Names are checked against an offensive-word filter. Game Center is run by Apple under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a>; we don't receive your Apple Account details.</p>
 
+  <h2>Teams</h2>
+  <p>From level 15 you can join or make a team. To let players share teams, the game uses Google Firebase (Firebase Authentication and Cloud Firestore), which stores:</p>
+  <ul>
+    <li><b>A player ID.</b> Firebase creates a random ID for you. If you're signed in to Game Center, it's linked to your Game Center player so your team follows you to a new device. We don't receive your Apple Account, email address or real name.</li>
+    <li><b>Your player name</b>, which your teammates can see. Please don't use your real name as your player name.</li>
+    <li><b>Team details:</b> team names (typed by the player who makes the team and checked against an offensive-word filter), badges and mottos (chosen from preset options), which team you're in and when you joined.</li>
+    <li><b>Team activity:</b> the moonstones you earn each week and month, your win streak, requests for lives and album cards, card trades and invite codes.</li>
+  </ul>
+  <p>We use this only to run teams, team chests, team leaderboards, the Great Bloom and friend invites. Firebase is run by Google as our service provider; you can read <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy information</a>. Some teammates in the game are computer-controlled helpers that keep small teams active; they don't receive any information about you.</p>
+  <p>Leaving a team removes you from its member list. To delete all of your Teams data, email us with your player name and your invite code (shown in the Great Bloom), and we'll delete it within 30 days.</p>
+
   <h2>Reporting a player name</h2>
   <p>If you report a name on the leaderboard, the app sends us the reported name, that player's Game Center player ID, your player name and your Game Center player ID, so we can review it. Reports are delivered to our email through FormSubmit, an email form service. We use reports only to review names and delete them when the review is done. Hiding a player only affects your device and isn't sent to anyone.</p>
+  <p>In Teams, if you report a team name or a teammate's name, the report is stored in Firebase with the reported name, the team, the reason you chose, your player ID and the time, so we can review it. Only we can read reports. Hiding a team or blocking a player only affects your device.</p>
 
   <h2>Purchases</h2>
-  <p>If you buy a gem pack, the payment is handled by Apple. We never see your name, email address or payment details. We use RevenueCat, a purchase service, to confirm with Apple that a purchase is real so the gems can be added. RevenueCat receives a record of the purchase (which pack, the date and an anonymous ID created for your device). This record is not linked to your identity and is used only to make purchases work. You can read <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's privacy policy</a>.</p>
+  <p>If you buy a gem pack, open the Piggy Bank or buy a Season Pass, the payment is handled by Apple. We never see your name, email address or payment details. We use RevenueCat, a purchase service, to confirm with Apple that a purchase is real so your gems or rewards can be added. RevenueCat receives a record of the purchase (which item, the date and an anonymous ID created for your device). This record is not linked to your identity and is used only to make purchases work. You can read <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's privacy policy</a>.</p>
 
   <h2>What we don't do</h2>
   <ul>
